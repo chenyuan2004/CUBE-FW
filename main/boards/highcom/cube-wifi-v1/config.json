@@ -1,0 +1,18 @@
+{
+    "manufacturer": "highcom",
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "cube-wifi-v1",
+            "sdkconfig_append": [
+                "CONFIG_FREERTOS_HZ=1000",
+                "CONFIG_LV_USE_QRCODE=y",
+                "CONFIG_BOARD_TYPE_HIGHCOM_CUBE_WIFI_V1_BOARD=y",
+                "CONFIG_USE_HOTSPOT_WIFI_PROVISIONING=n",
+                "CONFIG_USE_ACOUSTIC_WIFI_PROVISIONING=y",
+                "CONFIG_USE_ESP_BLUFI_WIFI_PROVISIONING=y",
+                "CONFIG_OTA_URL=\"http: //192.168.255.37:8002/xiaozhi/ota/\""
+            ]
+        }
+    ]
+}
